@@ -6,7 +6,7 @@
 /*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:46:49 by mbodin            #+#    #+#             */
-/*   Updated: 2026/11/30 14:48:04 by mbodin           ###   ########.fr       */
+/*   Updated: 2026/11/30 15:45:54 by mbodin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,6 +32,6 @@ typedef struct s_data
 	int			bench;
 	double		disorder;
 	int			ops[11];
-}
+}	t_data;
 
 #endif

@@ -6,7 +6,7 @@
 /*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:40:12 by mbodin            #+#    #+#             */
-/*   Updated: 2026/11/30 15:04:11 by mbodin           ###   ########.fr       */
+/*   Updated: 2026/11/30 15:43:47 by mbodin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,5 +23,5 @@ int	main(int argc, char **argv)
 		temp = ft_split(argv[1], ' ');
 	}
 	else
-	
+		temp = argv;
 }
