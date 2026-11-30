@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
+/*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:40:12 by mbodin            #+#    #+#             */
-/*   Updated: 2026/11/30 12:30:33 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/11/30 15:04:11 by mbodin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,14 @@
 
 int	main(int argc, char **argv)
 {
+	char	**temp;
+
 	if (argc < 2)
 		return (0);
-	else if (argc = 2)
+	else if (argc == 2)
 	{
-		//ft_split
+		temp = ft_split(argv[1], ' ');
 	}
 	else
-
+	
 }
