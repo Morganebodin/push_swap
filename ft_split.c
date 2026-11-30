@@ -6,7 +6,7 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 12:29:34 by akalkan           #+#    #+#             */
-/*   Updated: 2026/11/30 12:30:28 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/11/30 14:16:41 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,6 +41,7 @@ char	**ft_split(char const *s, char c)
 		}
 	}
 	arr[word] = NULL;
+
 	return (arr);
 }
 
