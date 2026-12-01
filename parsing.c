@@ -6,13 +6,14 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 12:09:50 by akalkan           #+#    #+#             */
-/*   Updated: 2026/12/01 15:13:15 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/01 17:13:47 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 void	args_to_int(char *s);
+char	*check_values(char *string);
 
 int	parse_args(int argc, char **argv, t_data *data)
 {
@@ -32,8 +33,9 @@ int	parse_args(int argc, char **argv, t_data *data)
 		temp = ft_split(argv[i], ' ');
 		while (temp[j])
 		{
-			args_to_int(temp[j]);
-			//printf("%s\n", temp[j]);
+			//args_to_int(temp[j]);
+			printf("%s\n", temp[j]);
+			printf("%s", check_values(temp[j]));
 			j++;
 		}
 		i++;
@@ -44,4 +46,18 @@ int	parse_args(int argc, char **argv, t_data *data)
 void	args_to_int(char *s)
 {
 	printf("%i\n", ft_atoi(s));
+}
+
+char	*check_values(char *string)
+{
+	int	i;
+
+	i = 0;
+	while (string[i])
+	{
+		if ((string[i] == '-' || string[i] == '+') && (string[i+1] == '-' || string[i+1] == '+'))
+			return ("error");
+		i++;
+	}
+	return ("nope");
 }
