@@ -5,33 +5,44 @@
 #                                                     +:+ +:+         +:+      #
 #    By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
-#    Created: 2026/11/30 14:45:56 by mbodin            #+#    #+#              #
-#    Updated: 2026/11/30 14:48:22 by mbodin           ###   ########.fr        #
+#    Created: 2026/12/01 10:40:23 by akalkan           #+#    #+#              #
+#    Updated: 2026/12/01 16:41:56 by mbodin           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = 
+NAME		= push_swap
 
-CC = gcc
-CFLAGS = -c -Wall -Wextra -Werror
+CC			= cc
+CFLAGS		= -Wall -Wextra -Werror
+RM			= rm -f
 
-SRCS =	
+LIBFT_DIR	= libft
+LIBFT		= $(LIBFT_DIR)/libft.a
 
-DEPS = push_swap.h
+SRCS		=	stack_utils.c \
+				push_swap.c \
+				parsing.c \
+				errors.c
 
-OBJ = $(SRCS:.c=.o)
+
+OBJS		= $(SRCS:.c=.o)
 
 all: $(NAME)
 
-$(NAME):
-	$(CC) $(CFLAGS) $(SRCS) $(DEPS)
-	ar rcs $(NAME) $(OBJ)
+$(NAME): $(OBJS)
+	make -C $(LIBFT_DIR)
+	$(CC) $(CFLAGS) $(OBJS) $(LIBFT) -o $(NAME)
+
+%.o: %.c push_swap.h
+	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
-	rm -f $(OBJ)
+	make -C $(LIBFT_DIR) clean
+	$(RM) $(OBJS)
 
 fclean: clean
-	rm -f $(NAME)
+	make -C $(LIBFT_DIR) fclean
+	$(RM) $(NAME)
 
 re: fclean all
 

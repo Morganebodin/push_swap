@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
+/*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:46:49 by mbodin            #+#    #+#             */
-/*   Updated: 2026/11/30 15:45:54 by mbodin           ###   ########.fr       */
+/*   Updated: 2026/12/01 15:23:58 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,9 @@
 
 # include <stdio.h>
 # include <stdlib.h>
+# include <unistd.h>
+# include "./libft/libft.h"
+# include <limits.h>
 
 typedef struct s_stack
 {
@@ -33,5 +36,7 @@ typedef struct s_data
 	double		disorder;
 	int			ops[11];
 }	t_data;
+
+int	parse_args(int argc, char **argv, t_data *data);
 
 #endif
