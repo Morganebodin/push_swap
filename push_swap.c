@@ -6,7 +6,7 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:40:12 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/01 13:07:14 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/01 14:50:39 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ int	main(int argc, char **argv)
 		return (0);
 	data.a = NULL;
 	data.b = NULL;
-	parse_args(argc, argv);
+	parse_args(argc, argv, &data);
 	print_stack_test(data.a);
 	return (0);
 }
