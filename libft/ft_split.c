@@ -5,12 +5,12 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/30 12:29:34 by akalkan           #+#    #+#             */
-/*   Updated: 2026/11/30 14:16:41 by akalkan          ###   ########.fr       */
+/*   Created: 2026/11/09 13:21:03 by akalkan           #+#    #+#             */
+/*   Updated: 2026/11/11 14:54:28 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "libft.h"
 
 static int		word_count(const char *s, char c);
 static size_t	word_len(const char *s, char c);
@@ -41,7 +41,6 @@ char	**ft_split(char const *s, char c)
 		}
 	}
 	arr[word] = NULL;
-
 	return (arr);
 }
 

@@ -6,7 +6,7 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:46:49 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/01 10:56:26 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/01 12:26:03 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,20 +15,9 @@
 
 # include <stdio.h>
 # include <stdlib.h>
-
-typedef struct s_command
-{
-	int	sa;
-	int	sb;
-	int	ss;
-	int	pa;
-	int	pb;
-	int	ra;
-	int	rb;
-	int	rr;
-	int	rra;
-	int	rrb;
-}	t_command;
+# include <unistd.h>
+# include "./libft/libft.h"
+# include <limits.h>
 
 typedef struct s_stack
 {
@@ -48,8 +37,6 @@ typedef struct s_data
 	int			ops[11];
 }	t_data;
 
-void	ft_lstadd_front(t_stack **lst, t_stack *new);
-char	**ft_split(char const *s, char c);
-char	*ft_substr(char const *s, unsigned int start, size_t len);
-t_stack	*ft_create_node(int data);
+void	parse_args(int argc, char **argv);
+
 #endif

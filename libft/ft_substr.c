@@ -5,14 +5,12 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/30 14:07:10 by akalkan           #+#    #+#             */
-/*   Updated: 2026/11/30 14:08:18 by akalkan          ###   ########.fr       */
+/*   Created: 2026/11/07 14:32:27 by akalkan           #+#    #+#             */
+/*   Updated: 2026/11/09 12:57:27 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
-
-static size_t	ft_strlen(const char *str);
+#include "libft.h"
 
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
@@ -38,14 +36,4 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	}
 	sub_str[j] = '\0';
 	return (sub_str);
-}
-
-size_t	ft_strlen(const char *str)
-{
-	int	i;
-
-	i = 0;
-	while (str[i])
-		i++;
-	return (i);
 }
