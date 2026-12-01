@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   stack_utils.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
+/*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 14:32:24 by akalkan           #+#    #+#             */
-/*   Updated: 2026/12/01 14:44:42 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/01 16:40:52 by mbodin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,3 +55,4 @@ t_stack	*stack_last(t_stack *lst)
 	}
 	return (lst);
 }
+
