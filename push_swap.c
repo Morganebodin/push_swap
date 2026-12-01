@@ -6,7 +6,7 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:40:12 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/01 12:25:52 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/01 12:28:03 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,7 @@ void	print_stack_test(t_stack *a)
 		a = a->next;
 	}
 }
+
 int	main(int argc, char **argv)
 {
 	t_data	data;

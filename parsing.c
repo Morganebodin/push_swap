@@ -6,20 +6,25 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 12:09:50 by akalkan           #+#    #+#             */
-/*   Updated: 2026/12/01 12:25:46 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/01 12:35:20 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	parse_args(int argc, char **argv)
+int	parse_args(int argc, char **argv)
 {
-	int	i;
+	int		i;
+	char	*temp;
 
+	if (argc < 2)
+		return (0);
 	i = 1;
 	while (i < argc)
 	{
-		printf("%s\n", argv[i]);
+		temp = *ft_split(argv[i], ' ');
+		printf("%s\n", temp);
 		i++;
 	}
+	return (1);
 }
