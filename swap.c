@@ -6,7 +6,7 @@
 /*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 13:31:04 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/02 15:55:03 by mbodin           ###   ########.fr       */
+/*   Updated: 2026/12/02 17:15:03 by mbodin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,9 +35,18 @@ static void	do_swap(t_stack **stack)
 void	do_sa(t_stack *stack a)
 {
 	do_swap (*stack a);
+	ft_putstr("sa\n");
 }
 
 void	do_sb(t_stack *stack b)
 {
 	do_swap (*stack b);
+	ft_putstr("sb\n");
+}
+
+void	do_ss(t_stack *a, t_stack *b)
+{
+	do_swap (*stack a);
+	do_swap (*stack b);
+	ft_putstr("ss\n");
 }
