@@ -6,7 +6,7 @@
 #    By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/01 10:40:23 by akalkan           #+#    #+#              #
-#    Updated: 2026/12/01 14:42:34 by akalkan          ###   ########.fr        #
+#    Updated: 2026/12/02 13:45:57 by akalkan          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -21,7 +21,7 @@ LIBFT		= $(LIBFT_DIR)/libft.a
 
 SRCS		= stack_utils.c \
 			  push_swap.c \
-			  parsing.c
+			  parsing.c \
 
 OBJS		= $(SRCS:.c=.o)
 

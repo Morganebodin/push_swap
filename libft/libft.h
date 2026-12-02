@@ -6,7 +6,7 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 12:14:52 by akalkan           #+#    #+#             */
-/*   Updated: 2026/12/01 14:28:47 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/02 13:54:31 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@
 # include <stdlib.h>
 # include <bsd/string.h>
 # include <unistd.h>
+# include <limits.h>
 
 typedef struct s_list
 {
