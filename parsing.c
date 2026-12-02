@@ -6,7 +6,7 @@
 /*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 12:09:50 by akalkan           #+#    #+#             */
-/*   Updated: 2026/12/01 17:43:22 by mbodin           ###   ########.fr       */
+/*   Updated: 2026/12/02 13:31:58 by mbodin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,9 +36,11 @@ int	parse_args(int argc, char **argv, t_data *data)
 		while (temp[j])
 		{
 			args_to_int(temp[j]);
-			if (check_doubles()) // a completer
+			if (temp < INT_MIN || temp > INT_MAX)
 				error_msg("Error");
-			if (!check_nbr()) // a completer
+			if (check_doubles(temp)) // a finir
+				error_msg("Error");
+			if (!check_nbr(temp))
 				error_msg("Error");
 			//printf("%s\n", temp[j]);
 			j++;
@@ -51,6 +53,4 @@ int	parse_args(int argc, char **argv, t_data *data)
 void	args_to_int(char *s)
 {
 	printf("%i\n", ft_atoi(s));
-	if ( < INT_MIN || > INT_MAX) // a completer
-			error_msg("Error");
 }
