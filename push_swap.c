@@ -6,7 +6,7 @@
 /*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:40:12 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/01 16:01:31 by mbodin           ###   ########.fr       */
+/*   Updated: 2026/12/03 11:32:46 by mbodin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,8 @@ int	main(int argc, char **argv)
 		return (0);
 	data.a = NULL;
 	data.b = NULL;
-	parse_args(argc, argv, &data);
+	// check si les ints sont valides si oui return 1 si non return 0
+	parse_int(argc, argv);
 	print_stack_test(data.a);
 	return (0);
 }
