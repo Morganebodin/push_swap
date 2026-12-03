@@ -6,7 +6,7 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:40:12 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/02 15:42:50 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/02 16:07:27 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,7 @@ int	main(int argc, char **argv)
 	data.a = NULL;
 	data.b = NULL;
 	// check si les ints sont valides si oui return 1 si non return 0
-	parse_args(argc, argv);
+	parse_int(argc, argv);
 	print_stack_test(data.a);
 	return (0);
 }

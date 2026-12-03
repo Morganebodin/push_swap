@@ -6,7 +6,7 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 12:09:50 by akalkan           #+#    #+#             */
-/*   Updated: 2026/12/02 15:30:20 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/02 16:07:48 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int	ft_atol(const char *nptr, int *out);
 
-int	parse_args(int argc, char **argv)
+int	parse_int(int argc, char **argv)
 {
 	int		i;
 	int		j;

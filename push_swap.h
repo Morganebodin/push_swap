@@ -6,7 +6,7 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:46:49 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/02 15:28:50 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/02 16:07:34 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,6 +37,6 @@ typedef struct s_data
 	int			ops[11];
 }	t_data;
 
-int	parse_args(int argc, char **argv);
+int	parse_int(int argc, char **argv);
 
 #endif
