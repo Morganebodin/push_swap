@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
+/*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:46:49 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/01 15:23:58 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/03 11:33:41 by mbodin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,6 +37,6 @@ typedef struct s_data
 	int			ops[11];
 }	t_data;
 
-int	parse_args(int argc, char **argv, t_data *data);
+int	parse_int(int argc, char **argv);
 
 #endif
