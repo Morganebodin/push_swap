@@ -6,7 +6,7 @@
 /*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:49:55 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/03 11:20:03 by mbodin           ###   ########.fr       */
+/*   Updated: 2026/12/03 12:06:33 by mbodin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,5 +21,6 @@ void	do_push(t_stack **src, t_stack **dst)
 	if (*src == NULL || src == NULL)
 		return ;
 	node = *src;
-	
+	*src = (*src)-> next;
+	if (dst == NULL)
 }
