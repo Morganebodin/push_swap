@@ -6,7 +6,7 @@
 /*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:49:55 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/04 10:37:28 by mbodin           ###   ########.fr       */
+/*   Updated: 2026/12/04 14:37:08 by mbodin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ void	do_push(t_stack **src, t_stack **dst)
 	*dst = head_b;
 }
 
-/*void	do_pa(t_stack *a)
+void	do_pa(t_stack *a)
 {
 	do_push(a);
 	ft_putstr("pa\n");
@@ -43,7 +43,7 @@ void	do_pa(t_stack *b)
 {
 	do_push(b);
 	ft_putstr("pb\n");
-}*/
+}
 
 #include "push_swap.h"
 #include <stdio.h>
