@@ -6,7 +6,7 @@
 /*   By: mbodin <mbodin@student.42nice.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:49:55 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/03 16:15:23 by mbodin           ###   ########.fr       */
+/*   Updated: 2026/12/04 10:37:28 by mbodin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,16 +18,32 @@ void	do_push(t_stack **src, t_stack **dst)
 	t_stack	*head_b;
 	t_stack	*second_b;
 
-	if (*src == NULL || src == NULL)
+	if (src == NULL || *src == NULL)
 		return ;
-	head_a = *dst;
 	head_b = *src;
-	second_b -> prev = NULL;
-	head_b -> next = head_a;
-	head_a -> prev = head_b;
-	head_b -> prev = NULL;
-	head_b = second_b;
+	second_b = head_b->next;
+	head_a = *dst;
+	if (second_b != NULL)
+		second_b->prev = NULL;
+	head_b->prev = NULL;
+	head_b->next = head_a;
+	if (head_a != NULL)
+		head_a->prev = head_b;
+	*src = second_b;
+	*dst = head_b;
 }
+
+/*void	do_pa(t_stack *a)
+{
+	do_push(a);
+	ft_putstr("pa\n");
+}
+
+void	do_pa(t_stack *b)
+{
+	do_push(b);
+	ft_putstr("pb\n");
+}*/
 
 #include "push_swap.h"
 #include <stdio.h>
